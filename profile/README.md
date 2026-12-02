@@ -20,6 +20,7 @@
 | --- | --- | --- | --- |
 | [craft-launcher](https://github.com/util-lib/craft-launcher) | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | macOS · Win · Linux · FreeBSD · Web | Craft 앱 런처 |
 | [vorssaint-utils](https://github.com/util-lib/vorssaint-utils) | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | macOS 14+ (Apple Silicon) | 앱 전환·창 배치 등을 담은 메뉴 막대 유틸 모음 |
+| [vlmcsd](https://github.com/util-lib/vlmcsd) | [Wind4/vlmcsd](https://github.com/Wind4/vlmcsd) | Linux · macOS · Win · FreeBSD 등 | C로 만든 KMS(Windows·Office 볼륨 라이선스 인증) 서버 에뮬레이터. 원본은 보관(archived) 상태 |
 
 ## 에디터 · 터미널
 
@@ -49,3 +50,5 @@
 | [ruffle](https://github.com/util-lib/ruffle) | [ruffle-rs/ruffle](https://github.com/ruffle-rs/ruffle) | Win · macOS · Linux · 브라우저 | Rust로 만든 Flash Player 에뮬레이터(데스크톱 앱·브라우저 확장) |
 | [AnyPS5](https://github.com/util-lib/AnyPS5) | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | Linux · Win (리링커는 macOS도) | PS5 실행 파일을 Linux·Windows용으로 자동 포팅 |
 | [Eglantine](https://github.com/util-lib/Eglantine) | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | Win · Linux · macOS | 실험 단계의 Switch 2 에뮬레이터 |
+| [MacNativeGames](https://github.com/util-lib/MacNativeGames) | [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) | macOS · iOS · iPadOS (Apple Silicon) | 직접 산 Switch 게임을 에뮬레이션 없이 Apple 기기에서 네이티브로 실행하는 실험 프로젝트. 게임 파일은 들어 있지 않음 |
+| [retrobios](https://github.com/util-lib/retrobios) | [Abdess/retrobios](https://github.com/Abdess/retrobios) | RetroArch·Batocera·EmuDeck 등 | 에뮬레이터용 BIOS·펌웨어 파일을 맞는 폴더에 설치하고 검증. 실제 BIOS 파일이 들어 있음(약 6.7GB) |

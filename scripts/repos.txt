@@ -6,6 +6,7 @@ anefzaoui/misterdownloadmanager
 # 런처 · 시스템
 storytold/craft-launcher
 vorssaint/vorssaint-utils
+Wind4/vlmcsd
 # 에디터 · 터미널
 zed-industries/zed
 warpdotdev/warp
@@ -23,3 +24,5 @@ hrydgard/ppsspp
 dolphin-emu/dolphin
 OpenEmu/OpenEmu
 ruffle-rs/ruffle
+ly05010419/MacNativeGames
+Abdess/retrobios
