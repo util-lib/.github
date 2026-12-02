@@ -3,7 +3,7 @@
 직접 써보거나 눈여겨본 **오픈소스 유틸 프로그램을 모아두는 아카이브**입니다. 여기 있는 레포는 모두 원본의 포크(사본)이며, 원작자의 라이선스를 따릅니다.
 최신 내용과 기여는 **원본 레포**에서 확인하세요. 포크는 정기적으로 원본과 동기화합니다.
 
-[파일 · 압축](#파일--압축) · [런처 · 시스템](#런처--시스템) · [에디터 · 터미널](#에디터--터미널) · [개발 도구](#개발-도구) · [에뮬레이터 · 게임](#에뮬레이터--게임)
+[파일 · 압축](#파일--압축) · [런처 · 시스템](#런처--시스템) · [오피스 · 문서](#오피스--문서) · [에디터 · 터미널](#에디터--터미널) · [개발 도구](#개발-도구) · [에뮬레이터 · 게임](#에뮬레이터--게임)
 
 ## 파일 · 압축
 
@@ -21,6 +21,12 @@
 | [craft-launcher](https://github.com/util-lib/craft-launcher) | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | macOS · Win · Linux · FreeBSD · Web | Craft 앱 런처 |
 | [vorssaint-utils](https://github.com/util-lib/vorssaint-utils) | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | macOS 14+ (Apple Silicon) | 앱 전환·창 배치 등을 담은 메뉴 막대 유틸 모음 |
 | [vlmcsd](https://github.com/util-lib/vlmcsd) | [Wind4/vlmcsd](https://github.com/Wind4/vlmcsd) | Linux · macOS · Win · FreeBSD 등 | C로 만든 KMS(Windows·Office 볼륨 라이선스 인증) 서버 에뮬레이터. 원본은 보관(archived) 상태 |
+
+## 오피스 · 문서
+
+| 포크 | 원본 | 플랫폼 | 내용 |
+| --- | --- | --- | --- |
+| [libreoffice-core](https://github.com/util-lib/libreoffice-core) | [LibreOffice/core](https://github.com/LibreOffice/core) | Win · macOS · Linux | 문서·스프레드시트·프레젠테이션을 다루는 무료 오피스 프로그램. 원본은 읽기 전용 미러이고 개발은 [Gerrit](https://gerrit.libreoffice.org/)에서 진행 |
 
 ## 에디터 · 터미널
 

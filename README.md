@@ -12,7 +12,7 @@
 
 스타만 해둔 레포라면:
 
-1. `scripts/repos.txt`에 `소유자/레포` 한 줄 추가
+1. `scripts/repos.txt`에 `소유자/레포` 한 줄 추가 (포크 이름을 바꾸려면 뒤에 한 칸 띄우고 이름을 적음. 예: `LibreOffice/core libreoffice-core`)
 2. `scripts/fork-all.sh` 실행
 3. `profile/README.md` 표에 한 줄 추가 후 커밋
 
