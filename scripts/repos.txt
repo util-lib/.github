@@ -1,0 +1,15 @@
+# 파일 · 압축
+xevrion/hatchzip
+KnifeLemon/Filee
+h5nam/mq-dir
+anefzaoui/misterdownloadmanager
+# 런처 · 시스템
+storytold/craft-launcher
+vorssaint/vorssaint-utils
+# 에디터 · 터미널
+zed-industries/zed
+warpdotdev/warp
+notepad-plus-plus/notepad-plus-plus
+# 개발 도구
+storytold/craft-anything
+ViscousPot/GitSync
