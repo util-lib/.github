@@ -41,5 +41,11 @@
 
 | 포크 | 원본 | 플랫폼 | 내용 |
 | --- | --- | --- | --- |
+| [shadPS4](https://github.com/util-lib/shadPS4) | [shadps4-emu/shadPS4](https://github.com/shadps4-emu/shadPS4) | Win · Linux · macOS · FreeBSD | PS4 에뮬레이터(초기 단계) |
+| [rpcs3](https://github.com/util-lib/rpcs3) | [RPCS3/rpcs3](https://github.com/RPCS3/rpcs3) | Win · Linux · macOS · FreeBSD | PS3 에뮬레이터 겸 디버거 |
+| [ppsspp](https://github.com/util-lib/ppsspp) | [hrydgard/ppsspp](https://github.com/hrydgard/ppsspp) | Win · macOS · Linux · Android · iOS | PSP 에뮬레이터, BIOS 파일 없이 실행 |
+| [dolphin](https://github.com/util-lib/dolphin) | [dolphin-emu/dolphin](https://github.com/dolphin-emu/dolphin) | Win · Linux · macOS · Android | GameCube·Wii 에뮬레이터 |
+| [OpenEmu](https://github.com/util-lib/OpenEmu) | [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) | macOS | 여러 레트로 게임기를 한 앱에서 돌리는 macOS 네이티브 프런트엔드 |
+| [ruffle](https://github.com/util-lib/ruffle) | [ruffle-rs/ruffle](https://github.com/ruffle-rs/ruffle) | Win · macOS · Linux · 브라우저 | Rust로 만든 Flash Player 에뮬레이터(데스크톱 앱·브라우저 확장) |
 | [AnyPS5](https://github.com/util-lib/AnyPS5) | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | Linux · Win (리링커는 macOS도) | PS5 실행 파일을 Linux·Windows용으로 자동 포팅 |
 | [Eglantine](https://github.com/util-lib/Eglantine) | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | Win · Linux · macOS | 실험 단계의 Switch 2 에뮬레이터 |

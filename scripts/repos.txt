@@ -17,3 +17,9 @@ pingdotgg/t3code
 # 에뮬레이터 · 게임
 boykopovar/AnyPS5
 Eglantine-Community/Eglantine
+shadps4-emu/shadPS4
+RPCS3/rpcs3
+hrydgard/ppsspp
+dolphin-emu/dolphin
+OpenEmu/OpenEmu
+ruffle-rs/ruffle
