@@ -3,7 +3,7 @@
 직접 써보거나 눈여겨본 **오픈소스 유틸 프로그램을 모아두는 아카이브**입니다. 여기 있는 레포는 모두 원본의 포크(사본)이며, 원작자의 라이선스를 따릅니다.
 최신 내용과 기여는 **원본 레포**에서 확인하세요. 포크는 정기적으로 원본과 동기화합니다.
 
-[파일 · 압축](#파일--압축) · [런처 · 시스템](#런처--시스템) · [에디터 · 터미널](#에디터--터미널) · [개발 도구](#개발-도구)
+[파일 · 압축](#파일--압축) · [런처 · 시스템](#런처--시스템) · [에디터 · 터미널](#에디터--터미널) · [개발 도구](#개발-도구) · [에뮬레이터 · 게임](#에뮬레이터--게임)
 
 ## 파일 · 압축
 
@@ -35,3 +35,11 @@
 | --- | --- | --- | --- |
 | [craft-anything](https://github.com/util-lib/craft-anything) | [storytold/craft-anything](https://github.com/storytold/craft-anything) | macOS · Win · Linux · FreeBSD · Web | 소프트웨어가 어떻게 동작하는지 분석하고 직접 만들어보는 도구 |
 | [GitSync](https://github.com/util-lib/GitSync) | [ViscousPot/GitSync](https://github.com/ViscousPot/GitSync) | Android · iOS | 원격 저장소와 기기 폴더를 동기화하는 모바일 Git 클라이언트 |
+| [t3code](https://github.com/util-lib/t3code) | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | macOS · Win · Linux · Web · 모바일 | Claude Code·Codex 등 코딩 에이전트를 컴퓨터나 폰에서 제어하는 앱 |
+
+## 에뮬레이터 · 게임
+
+| 포크 | 원본 | 플랫폼 | 내용 |
+| --- | --- | --- | --- |
+| [AnyPS5](https://github.com/util-lib/AnyPS5) | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | Linux · Win (리링커는 macOS도) | PS5 실행 파일을 Linux·Windows용으로 자동 포팅 |
+| [Eglantine](https://github.com/util-lib/Eglantine) | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | Win · Linux · macOS | 실험 단계의 Switch 2 에뮬레이터 |

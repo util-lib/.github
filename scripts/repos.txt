@@ -13,3 +13,7 @@ notepad-plus-plus/notepad-plus-plus
 # 개발 도구
 storytold/craft-anything
 ViscousPot/GitSync
+pingdotgg/t3code
+# 에뮬레이터 · 게임
+boykopovar/AnyPS5
+Eglantine-Community/Eglantine
