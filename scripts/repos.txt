@@ -3,10 +3,12 @@ xevrion/hatchzip
 KnifeLemon/Filee
 h5nam/mq-dir
 anefzaoui/misterdownloadmanager
+yt-dlp/yt-dlp
 # 런처 · 시스템
 storytold/craft-launcher
 vorssaint/vorssaint-utils
 Wind4/vlmcsd
+ventoy/Ventoy
 # 에디터 · 터미널
 zed-industries/zed
 warpdotdev/warp
