@@ -13,6 +13,7 @@
 | [Filee](https://github.com/util-lib/Filee) | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | Win · Linux · macOS(미리보기) | 이미지·PDF·오피스·HWP·영상·음성 등 263개 형식을 오프라인으로 변환 |
 | [mq-dir](https://github.com/util-lib/mq-dir) | [h5nam/mq-dir](https://github.com/h5nam/mq-dir) | macOS | 4분할 화면 네이티브 파일 매니저 |
 | [misterdownloadmanager](https://github.com/util-lib/misterdownloadmanager) | [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) | Win · macOS · Linux | Rust로 처음부터 만든 다운로드 매니저 |
+| [yt-dlp](https://github.com/util-lib/yt-dlp) | [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) | Win · macOS · Linux | 수많은 사이트의 영상·음성을 내려받는 명령줄 다운로더(youtube-dl 후속) |
 
 ## 런처 · 시스템
 
@@ -21,6 +22,7 @@
 | [craft-launcher](https://github.com/util-lib/craft-launcher) | [storytold/craft-launcher](https://github.com/storytold/craft-launcher) | macOS · Win · Linux · FreeBSD · Web | Craft 앱 런처 |
 | [vorssaint-utils](https://github.com/util-lib/vorssaint-utils) | [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | macOS 14+ (Apple Silicon) | 앱 전환·창 배치 등을 담은 메뉴 막대 유틸 모음 |
 | [vlmcsd](https://github.com/util-lib/vlmcsd) | [Wind4/vlmcsd](https://github.com/Wind4/vlmcsd) | Linux · macOS · Win · FreeBSD 등 | C로 만든 KMS(Windows·Office 볼륨 라이선스 인증) 서버 에뮬레이터. 원본은 보관(archived) 상태 |
+| [Ventoy](https://github.com/util-lib/Ventoy) | [ventoy/Ventoy](https://github.com/ventoy/Ventoy) | Win · Linux | ISO 파일을 복사만 하면 부팅되는 멀티 부팅 USB 만들기 도구 |
 
 ## 오피스 · 문서
 
