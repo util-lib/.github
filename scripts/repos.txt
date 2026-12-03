@@ -30,3 +30,4 @@ ly05010419/MacNativeGames
 Abdess/retrobios
 # 오피스 · 문서
 LibreOffice/core libreoffice-core
+zotero/zotero
