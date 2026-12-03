@@ -29,6 +29,7 @@
 | 포크 | 원본 | 플랫폼 | 내용 |
 | --- | --- | --- | --- |
 | [libreoffice-core](https://github.com/util-lib/libreoffice-core) | [LibreOffice/core](https://github.com/LibreOffice/core) | Win · macOS · Linux | 문서·스프레드시트·프레젠테이션을 다루는 무료 오피스 프로그램. 원본은 읽기 전용 미러이고 개발은 [Gerrit](https://gerrit.libreoffice.org/)에서 진행 |
+| [zotero](https://github.com/util-lib/zotero) | [zotero/zotero](https://github.com/zotero/zotero) | Win · macOS · Linux | 논문·자료를 모으고 정리·주석·인용하는 무료 문헌 관리 프로그램 |
 
 ## 에디터 · 터미널
 
