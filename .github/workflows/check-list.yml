@@ -1,0 +1,26 @@
+# Fails when the organization's forks and scripts/repos.txt or profile/README.md drift apart.
+name: check-list
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    # Daily 08:37 KST (23:37 UTC) to catch forks made or moved outside a PR. Off the hour to avoid queueing.
+    - cron: "37 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Compare forks with the lists
+        run: sh scripts/check-list.sh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ORG: ${{ github.repository_owner }}
