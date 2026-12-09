@@ -46,6 +46,9 @@
 | [craft-anything](https://github.com/util-lib/craft-anything) | [storytold/craft-anything](https://github.com/storytold/craft-anything) | macOS · Win · Linux · FreeBSD · Web | 소프트웨어가 어떻게 동작하는지 분석하고 직접 만들어보는 도구 |
 | [GitSync](https://github.com/util-lib/GitSync) | [ViscousPot/GitSync](https://github.com/ViscousPot/GitSync) | Android · iOS | 원격 저장소와 기기 폴더를 동기화하는 모바일 Git 클라이언트 |
 | [t3code](https://github.com/util-lib/t3code) | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | macOS · Win · Linux · Web · 모바일 | Claude Code·Codex 등 코딩 에이전트를 컴퓨터나 폰에서 제어하는 앱 |
+| [rederive](https://github.com/util-lib/rederive) | [EricJujianZou/rederive](https://github.com/EricJujianZou/rederive) | Claude Code | AI가 짠 코드의 설계 이유를 질문으로 되짚게 해 주는 스킬. 면접 준비나 오픈소스 학습에도 사용 |
+| [app-store-compliance](https://github.com/util-lib/app-store-compliance) | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Claude Code 등 코딩 에이전트 | App Store·Google Play 심사 거절 사례와 해결법, 제출 전 점검 스킬 |
+| [heretic](https://github.com/util-lib/heretic) | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Python | 추가 학습 없이 언어 모델의 검열·아첨 같은 성향을 줄이는 모델 수정 도구 |
 
 ## 에뮬레이터 · 게임
 
@@ -61,3 +64,5 @@
 | [Eglantine](https://github.com/util-lib/Eglantine) | [Eglantine-Community/Eglantine](https://github.com/Eglantine-Community/Eglantine) | Win · Linux · macOS | 실험 단계의 Switch 2 에뮬레이터 |
 | [MacNativeGames](https://github.com/util-lib/MacNativeGames) | [ly05010419/MacNativeGames](https://github.com/ly05010419/MacNativeGames) | macOS · iOS · iPadOS (Apple Silicon) | 직접 산 Switch 게임을 에뮬레이션 없이 Apple 기기에서 네이티브로 실행하는 실험 프로젝트. 게임 파일은 들어 있지 않음 |
 | [retrobios](https://github.com/util-lib/retrobios) | [Abdess/retrobios](https://github.com/Abdess/retrobios) | RetroArch·Batocera·EmuDeck 등 | 에뮬레이터용 BIOS·펌웨어 파일을 맞는 폴더에 설치하고 검증. 실제 BIOS 파일이 들어 있음(약 6.7GB) |
+| [pixelfx](https://github.com/util-lib/pixelfx) | [patch-gg/pixelfx](https://github.com/patch-gg/pixelfx) | 브라우저 · Claude Code | 짧은 코드로 만든 픽셀 아트 효과 244개와 새 효과를 만드는 스킬 |
+| [Claude-Code-Game-Studios](https://github.com/util-lib/Claude-Code-Game-Studios) | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Claude Code | 에이전트 49개와 워크플로 스킬 72개로 게임 개발 스튜디오 역할을 나눠 맡기는 구성 |
