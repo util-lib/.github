@@ -17,6 +17,9 @@ notepad-plus-plus/notepad-plus-plus
 storytold/craft-anything
 ViscousPot/GitSync
 pingdotgg/t3code
+EricJujianZou/rederive
+mjmirza/app-store-compliance
+p-e-w/heretic
 # 에뮬레이터 · 게임
 boykopovar/AnyPS5
 Eglantine-Community/Eglantine
@@ -28,6 +31,8 @@ OpenEmu/OpenEmu
 ruffle-rs/ruffle
 ly05010419/MacNativeGames
 Abdess/retrobios
+patch-gg/pixelfx
+Donchitos/Claude-Code-Game-Studios
 # 오피스 · 문서
 LibreOffice/core libreoffice-core
 zotero/zotero
